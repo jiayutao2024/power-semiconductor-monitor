@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-11-29T11:51:18+08:00",
-  "lookback_start": "2026-11-14",
+  "generated_at": "2026-11-30T12:22:46+08:00",
+  "lookback_start": "2026-11-15",
   "rows": [
+    {
+      "id": "rss-65f0f492d203",
+      "title": "多空辩论更新：民德电子定增10亿扩产，功率半导体收入增339.29%与亏损扩大分歧 - 证券之星",
+      "published_at": "2026-11-27",
+      "publisher": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1WmFVazdwNlBxZTFUUTAwY1BrdDlaWjRCQ0w2VDdMMEpkQVZhQUlKV2Uyb1ZtUWxEdnRIWEgxTXowRVlfV3RLRF9iYkNlUUhHc25xRENtT3FLbzMwTHBYbHln?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "供给",
+        "财务"
+      ],
+      "products": [
+        "功率器件"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-f5c5fe47e355",
+      "title": "华润微：第三轮调价已经完成 - Sohu",
+      "published_at": "2026-11-27",
+      "publisher": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb3YwRmE3ZzI1c0l4M0ZHT1hjYWxodTRUWWxGeUdjSGRvR2VhUHE2MEE5Z21rMHNuQWJfbE9TblUweDFKa0pEY3diMnlFbU04aUdrcVVyeXNMcGh6UmRFaU03TW80MXpDb0ZESkdkRDdnTVdiX2xfSjlEVFVmVS1VOVR0SGttVEdiTjQzdDd4Zw?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "价格"
+      ],
+      "products": [
+        "功率器件"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
     {
       "id": "rss-6d56f1f6cc2a",
       "title": "Littelfuse推出IXD704系列双通道4 A低边MOSFET栅极驱动器 - 新浪财经",
