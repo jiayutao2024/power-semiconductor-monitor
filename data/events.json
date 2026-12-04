@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-04T06:11:23+08:00",
+  "generated_at": "2026-12-04T19:36:03+08:00",
   "lookback_start": "2026-11-19",
   "rows": [
-    {
-      "id": "rss-f5c5fe47e355",
-      "title": "华润微：第三轮调价已经完成 - Sohu",
-      "published_at": "2026-11-27",
-      "publisher": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTlsTTViTFlEQkNVX1dpM0NncDZzazd5RFZVd2h4Q0xGVWFtSlBZUGh5Mm9hNkFRa05vU3ZLc25pZFlVU0ZXeklocENCNFdJMEJSUFB2MHVDeE9WTURTZUY2ZHV4ZndxdWctSlc3SEY1b0xHdFFWVHk2U2ZHaGNGSlljUVRXdmREOE5BVA?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "价格"
-      ],
-      "products": [
-        "功率器件"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 1,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
     {
       "id": "rss-fe0535c5aaab",
       "title": "AI“吃电”！20家芯片厂商集体涨价，英飞凌回应 - 第一财经",
