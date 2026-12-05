@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-04T19:36:03+08:00",
-  "lookback_start": "2026-11-19",
+  "generated_at": "2026-12-05T12:34:29+08:00",
+  "lookback_start": "2026-11-20",
   "rows": [
+    {
+      "id": "rss-bd2a127cb2cf",
+      "title": "机器人关节，GaN功率级IC的新战场——宜普100V集成式方案量产 - 电子工程专辑EE Times China",
+      "published_at": "2026-12-04",
+      "publisher": "电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HRTBOeGVqajIxWlhBQXlqVEpTQzJfV3VlUHhxa1RtTVRTTWZfMVZ3QTVqX0kwWEdhYmxGTG9IZ1dKbzNfNVF3T0stQXFsdjNqcXI0?oc=5",
+      "source_tier": "T2",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "GaN"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
     {
       "id": "rss-fe0535c5aaab",
       "title": "AI“吃电”！20家芯片厂商集体涨价，英飞凌回应 - 第一财经",
