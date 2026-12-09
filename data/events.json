@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-08T16:23:15+08:00",
-  "lookback_start": "2026-11-23",
+  "generated_at": "2026-12-09T15:46:40+08:00",
+  "lookback_start": "2026-11-24",
   "rows": [
+    {
+      "id": "rss-c44e0449a544",
+      "title": "三星调整SiC和GaN功率半导体战略：收缩投资，重心转向HBM等AI产品 - 超能网",
+      "published_at": "2026-12-09",
+      "publisher": "超能网",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13VDJQZVJyc2pNOFkwT3BULTVmd3pteVMxb3lFUDNBWFFrRUM0RS1nc3duQUlsN3dZZG9YclhHTS1jVWVxOXd4a0lJWHdSQQ?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "SiC",
+        "GaN"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 3,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
     {
       "id": "renesas-price-report-20260910",
       "title": "媒体报道Renesas拟自2027年起调整部分产品价格",
