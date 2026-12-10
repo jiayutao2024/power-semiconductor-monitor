@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T15:46:40+08:00",
-  "lookback_start": "2026-11-24",
+  "generated_at": "2026-12-10T19:22:36+08:00",
+  "lookback_start": "2026-11-25",
   "rows": [
     {
       "id": "rss-c44e0449a544",
@@ -23,6 +23,51 @@
       ],
       "companies": [],
       "relevance_score": 3,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-366b4513653c",
+      "title": "宏微科技：已于近期向相关客户下发第二轮产品涨价函调价产品涵盖IGBT单管及模块、整流桥和MOSFET器件 - TradingView",
+      "published_at": "2026-12-09",
+      "publisher": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT3VFU0UyckxmVVp2a1dWQ2daUXBMYUhDT1d5bkdCNWVLZlFMT2NpZzdUZHdoUjVaZ1RIUXM0aWNrR0x4NWpaQWdWcGQyS3pKaDZMN0lvWmhpYUZYYXFuMkF2SjNva1VWR3c?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "价格"
+      ],
+      "products": [
+        "IGBT",
+        "MOSFET"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 2,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-35303398ea2f",
+      "title": "多空辩论更新：民德电子广芯微良率超95%、IGBT量产定档2027年，分歧焦点未改 - 证券之星",
+      "published_at": "2026-12-09",
+      "publisher": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IcnRDWVdhSjZ4OFpxdUJob2trbjN5LTFGb2hrLVdDVVpveS1rRFozTV9VbW4tamU1M1UxNHZtRXFaQXdhR0o5eVNiYkZFR2VYcWlhOWtlRkdGRUthdlNMNmdB?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "IGBT"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
