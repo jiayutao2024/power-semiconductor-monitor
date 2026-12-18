@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-17T11:22:53+08:00",
-  "lookback_start": "2026-12-02",
+  "generated_at": "2026-12-18T10:32:39+08:00",
+  "lookback_start": "2026-12-03",
   "rows": [
+    {
+      "id": "rss-eab8b9c296b8",
+      "title": "英伟达算力分成方案未定 功率半导体已先涨价 - 同花顺财经",
+      "published_at": "2026-12-18",
+      "publisher": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nSmZQblJqWWZtLUlEMmxvaC00aGdqVzRZcUlRdDhKOE5nQnpvR0JqM08wb3B0NXBEckxvbkdhdWRSNFJNNHltV0xGMTJVTFNkSlMwYlBTSDRJckwyTHZGNw?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "价格"
+      ],
+      "products": [
+        "功率器件"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-a3e9c9cb6a62",
+      "title": "美股异动| Wolfspeed(WOLF.US)大涨逾31% 与美光达成战略合作联合开发碳化硅方案_全球市场_财经 - 证券之星",
+      "published_at": "2026-12-17",
+      "publisher": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SWW4zNlhiUGVjVTRTREZMVENwUnp2MHhBSzNwdDd5MDFWeTU4Zm5nYTl3U2NnNVJPWWdwZzYyeWlRbGtkU2lhWVowVk1ncHd5TF9qdFhMelpUUDh5WXhQWA?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "客户/合同"
+      ],
+      "products": [
+        "SiC"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 2,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-720e3e0f582d",
+      "title": "美股异动 | Wolfspeed(WOLF.US)大涨逾31% 与美光达成战略合作联合开发碳化硅方案 - 凤凰网",
+      "published_at": "2026-12-17",
+      "publisher": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13QV81dXQtdnN5QXplVnJ2MkdodGJOeUdqZEVuQVZEazk1WkE2d1pBYXdYNk8tMTc1RzN6NzE4VkxzX2djemxHYnZ4SnY?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "客户/合同"
+      ],
+      "products": [
+        "SiC"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 2,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-a8d9d5cda4dc",
+      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装 - 富途牛牛",
+      "published_at": "2026-12-17",
+      "publisher": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVZNMUlzY2hZSXc3X2Rmd0puNlAySXJTOVNWM05ZT094RWxjbUNQeVllTVZhYTVJb2txZXgzZlVCLXZBY1kzSnZyUDBwQkFuZXFmeEpsNkhoMEhlZVdFeGtVOU42d1lWV0VZdzcwWUc1NnlhM3ItdEtCR3BPY3FWdVYxcHlLdnNPWVZsd1VNRDhiOGZtYVZPUkdrVTU?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "客户/合同"
+      ],
+      "products": [
+        "功率器件"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
     {
       "id": "rss-cfbdb290b8ff",
       "title": "AI数据中心电力革命带火功率半导体！伯恩斯坦看好英飞凌(IFNNY.US)、瑞萨(RNECY.US) 潜在上涨空间均超80% - 英为财情 Investing.com",
@@ -22,6 +110,28 @@
       ],
       "companies": [],
       "relevance_score": 3,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-bd2a127cb2cf",
+      "title": "机器人关节，GaN功率级IC的新战场——宜普100V集成式方案量产 - 电子工程专辑EE Times China",
+      "published_at": "2026-12-04",
+      "publisher": "电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HRTBOeGVqajIxWlhBQXlqVEpTQzJfV3VlUHhxa1RtTVRTTWZfMVZ3QTVqX0kwWEdhYmxGTG9IZ1dKbzNfNVF3T0stQXFsdjNqcXI0?oc=5",
+      "source_tier": "T2",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "GaN"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
