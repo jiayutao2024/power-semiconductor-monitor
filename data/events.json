@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T10:24:46+08:00",
-  "lookback_start": "2026-12-04",
+  "generated_at": "2026-12-20T10:04:19+08:00",
+  "lookback_start": "2026-12-05",
   "rows": [
     {
       "id": "rss-e711c05b20b7",
-      "title": "3连板热门股，澄清没有这些产能！芯片巨头溢价20%布局碳化硅，融资客加仓概念股出炉 - 证券时报",
+      "title": "3连板热门股，澄清没有这些产能！芯片巨头溢价20%布局碳化硅，融资客加仓概念股出炉 - 同花顺",
       "published_at": "2026-12-18",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yOFVVWC1MckFkdVVtLXhYakFEYVVrQVJhcmRkU0VJYmJzYzlEZDhUTnhSV1FXekFFOXdzdkRjZUNpa29WVXJJdldmZXVBNno4WnVGcGU4T2tsRHFY?oc=5",
+      "publisher": "同花顺",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWTA4Nk5yTnRyZmtPeVFTUWdEeGNVTXZJSElfQ2hIX0pTTDJnUnNTNGs2aVlvaVZ4cTROOHRZeDVsT2RKYjJCMTZwOFZuWmt5SUhzZGkycG5kWDJRQnVWUWRhbw?oc=5",
       "source_tier": "T3",
       "status": "discovery",
       "evidence_stage": "新闻线索/待核验",
@@ -19,6 +19,28 @@
       ],
       "applications": [
         "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-8ed7755de998",
+      "title": "瑶芯微启动H股招股：车规碳化硅兑现增长 数据中心、物理AI新赛道蓄势突围 - 中金在线",
+      "published_at": "2026-12-18",
+      "publisher": "中金在线",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kckxHV2ZkVWhZb0Q4WVBKc1BCeEREWU94clltNy1YUmdqMkd6S3g4RU9IWHRfZkhDd3hsS19fRVpDeXFhZGlMTUxGdjAzM3Q2dkdpZTB2WUJCUkFNYnZLaHlVWmsxM2VLRWc?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "SiC"
+      ],
+      "applications": [
+        "AI数据中心"
       ],
       "companies": [],
       "relevance_score": 1,
@@ -47,11 +69,33 @@
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
-      "id": "rss-4bd616d461d5",
-      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装，盘前暴涨37% - 富途牛牛",
+      "id": "rss-720e3e0f582d",
+      "title": "美股异动 | Wolfspeed(WOLF.US)大涨逾31% 与美光达成战略合作联合开发碳化硅方案 - 凤凰网",
+      "published_at": "2026-12-17",
+      "publisher": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13QV81dXQtdnN5QXplVnJ2MkdodGJOeUdqZEVuQVZEazk1WkE2d1pBYXdYNk8tMTc1RzN6NzE4VkxzX2djemxHYnZ4SnY?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "客户/合同"
+      ],
+      "products": [
+        "SiC"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 2,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-a8d9d5cda4dc",
+      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装 - 富途牛牛",
       "published_at": "2026-12-17",
       "publisher": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJJdkFKa1VSLS1UR09FZUNpYVg3QWtNYWRaUUdkV1dqMTRpTUFKcUh2VkVBeGdneGxzTVBjR09nUndrbWdFVEs3QWpaRjhPYkRIbUZwdElhRkplbHhpS01qQVhWT0pBZVYzUmlKT1lMeFZ3MXJOV0Y3TURYbFVZMmRVcjdwNmpReUpIdEhnMEZ6X2VsZDV1QjlSeHAwRWl6X2VJUg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVZNMUlzY2hZSXc3X2Rmd0puNlAySXJTOVNWM05ZT094RWxjbUNQeVllTVZhYTVJb2txZXgzZlVCLXZBY1kzSnZyUDBwQkFuZXFmeEpsNkhoMEhlZVdFeGtVOU42d1lWV0VZdzcwWUc1NnlhM3ItdEtCR3BPY3FWdVYxcHlLdnNPWVZsd1VNRDhiOGZtYVZPUkdrVTU?oc=5",
       "source_tier": "T3",
       "status": "discovery",
       "evidence_stage": "新闻线索/待核验",
@@ -88,28 +132,6 @@
       ],
       "companies": [],
       "relevance_score": 3,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
-    {
-      "id": "rss-bd2a127cb2cf",
-      "title": "机器人关节，GaN功率级IC的新战场——宜普100V集成式方案量产 - 电子工程专辑EE Times China",
-      "published_at": "2026-12-04",
-      "publisher": "电子工程专辑EE Times China",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HRTBOeGVqajIxWlhBQXlqVEpTQzJfV3VlUHhxa1RtTVRTTWZfMVZ3QTVqX0kwWEdhYmxGTG9IZ1dKbzNfNVF3T0stQXFsdjNqcXI0?oc=5",
-      "source_tier": "T2",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "产业动态"
-      ],
-      "products": [
-        "GaN"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 1,
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
