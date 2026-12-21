@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-20T10:04:19+08:00",
-  "lookback_start": "2026-12-05",
+  "generated_at": "2026-12-21T10:24:44+08:00",
+  "lookback_start": "2026-12-06",
   "rows": [
-    {
-      "id": "rss-e711c05b20b7",
-      "title": "3连板热门股，澄清没有这些产能！芯片巨头溢价20%布局碳化硅，融资客加仓概念股出炉 - 同花顺",
-      "published_at": "2026-12-18",
-      "publisher": "同花顺",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWTA4Nk5yTnRyZmtPeVFTUWdEeGNVTXZJSElfQ2hIX0pTTDJnUnNTNGs2aVlvaVZ4cTROOHRZeDVsT2RKYjJCMTZwOFZuWmt5SUhzZGkycG5kWDJRQnVWUWRhbw?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "供给"
-      ],
-      "products": [
-        "SiC"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 1,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
     {
       "id": "rss-8ed7755de998",
       "title": "瑶芯微启动H股招股：车规碳化硅兑现增长 数据中心、物理AI新赛道蓄势突围 - 中金在线",
@@ -41,6 +19,28 @@
       ],
       "applications": [
         "AI数据中心"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-e711c05b20b7",
+      "title": "3连板热门股，澄清没有这些产能！芯片巨头溢价20%布局碳化硅，融资客加仓概念股出炉 - 同花顺财经",
+      "published_at": "2026-12-18",
+      "publisher": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWTA4Nk5yTnRyZmtPeVFTUWdEeGNVTXZJSElfQ2hIX0pTTDJnUnNTNGs2aVlvaVZ4cTROOHRZeDVsT2RKYjJCMTZwOFZuWmt5SUhzZGkycG5kWDJRQnVWUWRhbw?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "供给"
+      ],
+      "products": [
+        "SiC"
+      ],
+      "applications": [
+        "多应用"
       ],
       "companies": [],
       "relevance_score": 1,
