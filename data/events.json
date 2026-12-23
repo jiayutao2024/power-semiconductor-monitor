@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-22T12:00:21+08:00",
-  "lookback_start": "2026-12-07",
+  "generated_at": "2026-12-23T11:27:50+08:00",
+  "lookback_start": "2026-12-08",
   "rows": [
+    {
+      "id": "rss-91c10733a913",
+      "title": "银河微电近亿元现金收购上海陆芯控制权 加码IGBT布局 - www.itsdw.cn",
+      "published_at": "2026-12-22",
+      "publisher": "www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tZEY5RlY0Rm5RaktYNVY3Tl8ybXA1ZzZHSmVJWTV0aVVCdTc2VDFxWDNrYzNkY1huMzRIbEZUNkF0eUdRSFQwSEVIdHg?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "IGBT"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
     {
       "id": "rss-ddc7015918b7",
       "title": "瑶芯微开启招股：手握全球首款碳化硅超级结功率器件，卡位AI数据中心与汽车电子黄金赛道_公司新闻 - 证券之星",
@@ -27,10 +49,10 @@
     },
     {
       "id": "rss-e711c05b20b7",
-      "title": "3连板热门股，澄清没有这些产能！芯片巨头溢价20%布局碳化硅，融资客加仓概念股出炉 - 证券时报",
+      "title": "3连板热门股，澄清没有这些产能！芯片巨头溢价20%布局碳化硅，融资客加仓概念股出炉 - 同花顺财经",
       "published_at": "2026-12-18",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yOFVVWC1MckFkdVVtLXhYakFEYVVrQVJhcmRkU0VJYmJzYzlEZDhUTnhSV1FXekFFOXdzdkRjZUNpa29WVXJJdldmZXVBNno4WnVGcGU4T2tsRHFY?oc=5",
+      "publisher": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sTHhMZUdWOGJ4eTNrU0d1RlFTRTUzYXozMUxxd0U0M3RpQXBMYkZjbThnb1JXeXlmMTV5RFNsUzRibFFlUXlvM21OYTFmR1N5enNuSDFDSzB5OUtsa1B6SnVB?oc=5",
       "source_tier": "T3",
       "status": "discovery",
       "evidence_stage": "新闻线索/待核验",
@@ -48,55 +70,11 @@
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
-      "id": "rss-720e3e0f582d",
-      "title": "美股异动 | Wolfspeed(WOLF.US)大涨逾31% 与美光达成战略合作联合开发碳化硅方案 - 凤凰网",
-      "published_at": "2026-12-17",
-      "publisher": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13QV81dXQtdnN5QXplVnJ2MkdodGJOeUdqZEVuQVZEazk1WkE2d1pBYXdYNk8tMTc1RzN6NzE4VkxzX2djemxHYnZ4SnY?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "客户/合同"
-      ],
-      "products": [
-        "SiC"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 2,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
-    {
-      "id": "rss-a8d9d5cda4dc",
-      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装 - 富途牛牛",
-      "published_at": "2026-12-17",
-      "publisher": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVZNMUlzY2hZSXc3X2Rmd0puNlAySXJTOVNWM05ZT094RWxjbUNQeVllTVZhYTVJb2txZXgzZlVCLXZBY1kzSnZyUDBwQkFuZXFmeEpsNkhoMEhlZVdFeGtVOU42d1lWV0VZdzcwWUc1NnlhM3ItdEtCR3BPY3FWdVYxcHlLdnNPWVZsd1VNRDhiOGZtYVZPUkdrVTU?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "客户/合同"
-      ],
-      "products": [
-        "功率器件"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 1,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
-    {
       "id": "rss-cfbdb290b8ff",
-      "title": "AI数据中心电力革命带火功率半导体！伯恩斯坦看好英飞凌(IFNNY.US)、瑞萨(RNECY.US) 潜在上涨空间均超80% - 英为财情 Investing.com",
+      "title": "AI数据中心电力革命带火功率半导体！伯恩斯坦看好英飞凌(IFNNY.US)、瑞萨(RNECY.US) 潜在上涨空间均超80% - Moomoo",
       "published_at": "2026-12-15",
-      "publisher": "英为财情 Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRzNHUlR1SjFHRDBJbldBV3FXZVVBSkRkVkdIWnA2ZzJRYkdVY1pMZE00enZwb2RpTkxGd050NlEzazFPYXB5UHkxM3FFczN3NmpNTndjbDNGV0QyamhKU2RaRmxYeHRJUXhTcnNSSEU?oc=5",
+      "publisher": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUxCT2Nwd3FUV012RThVSUlFa2xXd1FXWExDemR1aTJmQ2EtbGFfRUw0ZDVBRjNtWXZiNGo1OU5nM21qaC1XUzRRZDAzTkcydWFwUzRUWnJJOFFEUkplXzI2bkFIY0t2em5QWUhJaHVWVVNlTWFiOWI4ckVYNmJ4LTJqVzRYbkhCTVJCM0dQeHBWd0laamo1S3VYSGpoaUpsSXZlNjV4SUZtQQ?oc=5",
       "source_tier": "T3",
       "status": "discovery",
       "evidence_stage": "新闻线索/待核验",
