@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-23T11:27:50+08:00",
-  "lookback_start": "2026-12-08",
+  "generated_at": "2026-12-24T11:32:27+08:00",
+  "lookback_start": "2026-12-09",
   "rows": [
-    {
-      "id": "rss-91c10733a913",
-      "title": "银河微电近亿元现金收购上海陆芯控制权 加码IGBT布局 - www.itsdw.cn",
-      "published_at": "2026-12-22",
-      "publisher": "www.itsdw.cn",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tZEY5RlY0Rm5RaktYNVY3Tl8ybXA1ZzZHSmVJWTV0aVVCdTc2VDFxWDNrYzNkY1huMzRIbEZUNkF0eUdRSFQwSEVIdHg?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "产业动态"
-      ],
-      "products": [
-        "IGBT"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 1,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
     {
       "id": "rss-ddc7015918b7",
       "title": "瑶芯微开启招股：手握全球首款碳化硅超级结功率器件，卡位AI数据中心与汽车电子黄金赛道_公司新闻 - 证券之星",
@@ -48,6 +26,28 @@
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
+      "id": "rss-bd59970290a5",
+      "title": "对话方正微电子刘韧：IDM模式赋能国产第三代半导体 碳化硅AI数据中心渗透进入增长期 - 财联社",
+      "published_at": "2026-12-21",
+      "publisher": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FcWFLZVVVTnh6TDY0dm1FTFFXYWp6LUNkUzdwNkhKMXJFVHhCREFYRGs0c0dxbFE2VW84aXAzT3d4bEJOVW9YdA?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "SiC"
+      ],
+      "applications": [
+        "AI数据中心"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
       "id": "rss-e711c05b20b7",
       "title": "3连板热门股，澄清没有这些产能！芯片巨头溢价20%布局碳化硅，融资客加仓概念股出炉 - 同花顺财经",
       "published_at": "2026-12-18",
@@ -61,6 +61,50 @@
       ],
       "products": [
         "SiC"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-720e3e0f582d",
+      "title": "美股异动 | Wolfspeed(WOLF.US)大涨逾31% 与美光达成战略合作联合开发碳化硅方案 - 凤凰网",
+      "published_at": "2026-12-17",
+      "publisher": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13QV81dXQtdnN5QXplVnJ2MkdodGJOeUdqZEVuQVZEazk1WkE2d1pBYXdYNk8tMTc1RzN6NzE4VkxzX2djemxHYnZ4SnY?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "客户/合同"
+      ],
+      "products": [
+        "SiC"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 2,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
+    {
+      "id": "rss-a8d9d5cda4dc",
+      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装 - 富途牛牛",
+      "published_at": "2026-12-17",
+      "publisher": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVZNMUlzY2hZSXc3X2Rmd0puNlAySXJTOVNWM05ZT094RWxjbUNQeVllTVZhYTVJb2txZXgzZlVCLXZBY1kzSnZyUDBwQkFuZXFmeEpsNkhoMEhlZVdFeGtVOU42d1lWV0VZdzcwWUc1NnlhM3ItdEtCR3BPY3FWdVYxcHlLdnNPWVZsd1VNRDhiOGZtYVZPUkdrVTU?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "客户/合同"
+      ],
+      "products": [
+        "功率器件"
       ],
       "applications": [
         "多应用"
