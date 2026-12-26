@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:15:13+08:00",
-  "lookback_start": "2026-12-10",
+  "generated_at": "2026-12-26T11:12:29+08:00",
+  "lookback_start": "2026-12-11",
   "rows": [
     {
       "id": "rss-91c10733a913",
@@ -67,28 +67,6 @@
       ],
       "companies": [],
       "relevance_score": 2,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
-    {
-      "id": "rss-a8d9d5cda4dc",
-      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装 - 富途牛牛",
-      "published_at": "2026-12-17",
-      "publisher": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVZNMUlzY2hZSXc3X2Rmd0puNlAySXJTOVNWM05ZT094RWxjbUNQeVllTVZhYTVJb2txZXgzZlVCLXZBY1kzSnZyUDBwQkFuZXFmeEpsNkhoMEhlZVdFeGtVOU42d1lWV0VZdzcwWUc1NnlhM3ItdEtCR3BPY3FWdVYxcHlLdnNPWVZsd1VNRDhiOGZtYVZPUkdrVTU?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "客户/合同"
-      ],
-      "products": [
-        "功率器件"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 1,
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
