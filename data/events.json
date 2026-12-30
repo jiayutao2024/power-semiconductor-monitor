@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-29T12:46:59+08:00",
-  "lookback_start": "2026-12-14",
+  "generated_at": "2026-12-30T11:35:56+08:00",
+  "lookback_start": "2026-12-15",
   "rows": [
+    {
+      "id": "rss-d9fc4f9d7d5b",
+      "title": "开盘大涨100%，瑶芯微正式登陆港交所，国内产品布局最全面的功率半导体平台型企业 - 新浪财经",
+      "published_at": "2026-12-29",
+      "publisher": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZnlKSlk5aS1aakdkY19GYlVJbVh2cGVKNm9pek5VNEItMzQ3VFZNVFNxX1NSRE9JM3hMR3hhcEJza19nV0dUWnhoUlBCNlg1R3FMWkRpRDZPVF9fVGx1THRNUG5oNUZxLXpLZzJkRXQtYmJZc1lTV1lxdGV0c3VJNXc4N010REpfcE54bw?oc=5",
+      "source_tier": "T3",
+      "status": "discovery",
+      "evidence_stage": "新闻线索/待核验",
+      "event_types": [
+        "产业动态"
+      ],
+      "products": [
+        "功率器件"
+      ],
+      "applications": [
+        "多应用"
+      ],
+      "companies": [],
+      "relevance_score": 1,
+      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
+    },
     {
       "id": "rss-a8d9d5cda4dc",
       "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装 - 富途牛牛",
@@ -181,10 +203,5 @@
       "summary": "监管披露文件可核验行业调价汇总，但并非全部公司的原始调价函；看板单列为二次核验材料。"
     }
   ],
-  "failures": [
-    {
-      "query": "SiC 碳化硅 量产 定点",
-      "error": "HTTPError"
-    }
-  ]
+  "failures": []
 }
