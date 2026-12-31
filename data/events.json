@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T11:35:56+08:00",
-  "lookback_start": "2026-12-15",
+  "generated_at": "2026-12-31T11:46:12+08:00",
+  "lookback_start": "2026-12-16",
   "rows": [
     {
       "id": "rss-d9fc4f9d7d5b",
@@ -22,50 +22,6 @@
       ],
       "companies": [],
       "relevance_score": 1,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
-    {
-      "id": "rss-a8d9d5cda4dc",
-      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装 - 富途牛牛",
-      "published_at": "2026-12-17",
-      "publisher": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVZNMUlzY2hZSXc3X2Rmd0puNlAySXJTOVNWM05ZT094RWxjbUNQeVllTVZhYTVJb2txZXgzZlVCLXZBY1kzSnZyUDBwQkFuZXFmeEpsNkhoMEhlZVdFeGtVOU42d1lWV0VZdzcwWUc1NnlhM3ItdEtCR3BPY3FWdVYxcHlLdnNPWVZsd1VNRDhiOGZtYVZPUkdrVTU?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "客户/合同"
-      ],
-      "products": [
-        "功率器件"
-      ],
-      "applications": [
-        "多应用"
-      ],
-      "companies": [],
-      "relevance_score": 1,
-      "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
-    },
-    {
-      "id": "rss-cfbdb290b8ff",
-      "title": "AI数据中心电力革命带火功率半导体！伯恩斯坦看好英飞凌(IFNNY.US)、瑞萨(RNECY.US) 潜在上涨空间均超80% - Moomoo",
-      "published_at": "2026-12-15",
-      "publisher": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUxCT2Nwd3FUV012RThVSUlFa2xXd1FXWExDemR1aTJmQ2EtbGFfRUw0ZDVBRjNtWXZiNGo1OU5nM21qaC1XUzRRZDAzTkcydWFwUzRUWnJJOFFEUkplXzI2bkFIY0t2em5QWUhJaHVWVVNlTWFiOWI4ckVYNmJ4LTJqVzRYbkhCTVJCM0dQeHBWd0laamo1S3VYSGpoaUpsSXZlNjV4SUZtQQ?oc=5",
-      "source_tier": "T3",
-      "status": "discovery",
-      "evidence_stage": "新闻线索/待核验",
-      "event_types": [
-        "产业动态"
-      ],
-      "products": [
-        "功率器件"
-      ],
-      "applications": [
-        "AI数据中心"
-      ],
-      "companies": [],
-      "relevance_score": 3,
       "summary": "自动发现的公开新闻线索；需打开原文并交叉核验后，才可进入正式指标。"
     },
     {
